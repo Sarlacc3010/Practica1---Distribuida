@@ -1,0 +1,31 @@
+{
+  "name": "star-wars-fullstack-app",
+  "version": "1.0.0",
+  "description": "Aplicación fullstack para explorar personajes de Star Wars",
+  "private": true,
+  "scripts": {
+    "start": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "logs": "docker-compose logs -f",
+    "logs:backend": "docker-compose logs -f backend",
+    "logs:frontend": "docker-compose logs -f frontend",
+    "logs:db": "docker-compose logs -f mongodb",
+    "rebuild": "docker-compose up --build -d",
+    "clean": "docker-compose down -v"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "keywords": [
+    "star-wars",
+    "react",
+    "node",
+    "express",
+    "mongodb",
+    "docker",
+    "fullstack"
+  ],
+  "author": "Practica1-Distribuida",
+  "license": "MIT"
+}
